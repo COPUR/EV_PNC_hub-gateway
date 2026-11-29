@@ -1,0 +1,21 @@
+.contracts/
+*.iml
+.idea/
+
+# >>> COMPILE & RUNTIME ARTIFACTS GUARDRAILS >>>
+*.class
+**/bin/main/
+**/bin/test/
+**/bin/default/
+build/
+**/build/
+target/
+**/target/
+.gradle/
+**/.gradle/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+auditor-report.json
+# <<< COMPILE & RUNTIME ARTIFACTS GUARDRAILS <<<
